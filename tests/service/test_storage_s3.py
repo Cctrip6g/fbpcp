@@ -120,7 +120,7 @@ class TestS3StorageService(unittest.TestCase):
         service.copy(self.S3_FOLDER, self.LOCAL_FOLDER, True)
 
         os.makedirs.assert_has_calls(
-            [
+            
                 call("/foo/bar"),
                 call("/foo/baz"),
             ],
